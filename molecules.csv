@@ -1,0 +1,21 @@
+Molecule,MolecularWeight,BoilingPoint,MeltingPoint,Polarity,Density
+Water,18.02,100,0,9,1
+Methane,16.04,-161,-182,1,0.66
+Ethanol,46.07,78,-114,6,0.79
+Ammonia,17.03,-33,-78,7,0.73
+Benzene,78.11,80,5,2,0.88
+Acetone,58.08,56,-95,5,0.79
+Carbon Dioxide,44.01,-78,-57,1,1.98
+Methanol,32.04,65,-98,7,0.79
+Propane,44.1,-42,-188,1,0.49
+Butane,58.12,-1,-138,1,0.58
+Toluene,92.14,111,-95,2,0.87
+Acetic Acid,60.05,118,17,8,1.05
+Chloroform,119.38,61,-63,4,1.49
+Hexane,86.18,69,-95,1,0.66
+Phenol,94.11,182,41,6,1.07
+Formaldehyde,30.03,-19,-92,5,0.82
+Glycerol,92.09,290,18,9,1.26
+Cyclohexane,84.16,81,6,1,0.78
+Diethyl Ether,74.12,35,-116,3,0.71
+Nitric Acid,63.01,83,-42,8,1.51
